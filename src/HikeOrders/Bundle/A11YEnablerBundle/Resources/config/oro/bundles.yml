@@ -1,0 +1,2 @@
+bundles:
+  - { name: HikeOrders\Bundle\A11YEnablerBundle\HikeOrdersA11YEnablerBundle, priority: 255 }

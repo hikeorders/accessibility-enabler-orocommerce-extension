@@ -1,0 +1,9 @@
+{% block _a11y_enabler_widget %}
+
+    {% set widget_id = oro_config_value('hike_orders_a11_y_enabler.widget_id') %}
+
+    {% if widget_id is not empty %}
+        <script src="https://jsappcdn.hikeorders.com/main/assets/js/hko-accessibility.min.js?widgetId={{ widget_id }}"></script>
+    {% endif %}
+
+{% endblock %}

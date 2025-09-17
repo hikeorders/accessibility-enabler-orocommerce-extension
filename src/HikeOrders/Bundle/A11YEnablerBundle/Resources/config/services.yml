@@ -1,0 +1,10 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+    public: false
+
+  HikeOrders\Bundle\A11YEnablerBundle\Form\Type:
+    tags:
+      - { name: form.type }
+

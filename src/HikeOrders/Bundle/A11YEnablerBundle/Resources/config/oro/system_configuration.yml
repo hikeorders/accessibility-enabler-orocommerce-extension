@@ -1,0 +1,40 @@
+system_configuration:
+  groups:
+    a11y_enabler:
+      icon:  fa-wheelchair
+      title: 'Accessibility Enabler '
+
+  fields:
+    hike_orders_a11_y_enabler.widget_id:
+          data_type: string
+          type: Symfony\Component\Form\Extension\Core\Type\TextType
+          priority: 30
+          options:
+            required: false
+            label: 'Widget ID'
+            tooltip: 'Enter the Accessibility Enabler widget ID here'
+
+    hike_orders_a11_y_enabler.user_guide:
+      ui_only: true
+      type: 'HikeOrders\Bundle\A11YEnablerBundle\Form\Type\UserGuideType'
+      priority: 10
+      options:
+        text: ""
+        label: "     "
+        required: false
+        attr:
+          readonly: true
+
+
+  tree:
+    system_configuration:
+      platform:
+        children:
+          integrations:
+            children:
+              a11y_enabler:
+                children:
+                  general_setup:
+                    children:
+                      - hike_orders_a11_y_enabler.widget_id
+                      - hike_orders_a11_y_enabler.user_guide

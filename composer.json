@@ -1,0 +1,29 @@
+{
+  "name": "hikeorders/accessibility-enabler-orocommerce-extension",
+  "type": "symfony-bundle",
+  "homepage": "https://hikeorders.com/accessibility/home/",
+  "description": "Adds accessibility enabler widget to your ecommerce storefront",
+  "license": "OSL-3.0",
+  "authors": [
+    {
+      "name": "HikeOrders",
+      "email": "team@hikeorders.com"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "HikeOrders\\Bundle\\A11YEnablerBundle\\": "src/HikeOrders/Bundle/A11YEnablerBundle/"
+    }
+  },
+  "extra": {
+    "branch-alias": {
+      "dev-master": "1.0-dev"
+    }
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true,
+  "require": {
+    "php": ">=8.1",
+    "oro/platform": "^6.0"
+  }
+}

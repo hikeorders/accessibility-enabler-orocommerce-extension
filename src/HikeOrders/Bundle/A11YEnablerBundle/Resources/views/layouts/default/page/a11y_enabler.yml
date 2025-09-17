@@ -1,0 +1,10 @@
+layout:
+  actions:
+    - '@setBlockTheme':
+        themes: '@HikeOrdersA11YEnabler/layouts/default/page/a11y_enabler.html.twig'
+
+    - '@add':
+        id: a11y_enabler
+        parentId: page_footer
+        blockType: block
+        prepend: false
